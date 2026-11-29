@@ -1,11 +1,11 @@
 {
-  "version": "0.2.27",
-  "build": "20261126-023914",
-  "published": "2026-11-26",
+  "version": "0.2.33",
+  "build": "20261129-135216",
+  "published": "2026-11-29",
   "minimumSystemVersion": "15.0",
-  "notes": "New in 0.2.27:\n\n- Private calls: pair with Longvox for Windows on your private network and join audio, video and group video calls from this Mac, with a camera and microphone check before you join.\n- Preview, for the next Longvox for Windows (0.2.2 does not have these yet): call one of your own devices directly, share a single window during a call, and allow the other person to control that window. You approve each session on this Mac and can stop it at any time. Control needs Screen Recording, Accessibility and Input Monitoring.\n- Your devices, directly: pair your Mac with your other Longvox devices using an 8-digit code, and meetings, recordings, voices and corrections sync end-to-end encrypted, with no other network software needed.\n- Russian interface: the whole app follows your macOS language, English or Russian.\n- Meetings: correct a line of a transcript, rename a speaker's label, and see action items from all meetings in one list.\n- Privacy and permission texts now say exactly what each permission is for and what is sent where.",
-  "url": "https://raw.githubusercontent.com/bigsov/longvox-app/main/releases/0.2.27/Longvox-0.2.27.zip",
-  "sha256": "8a5ec6f7943324f78961e2f4b4815742ca766302d66f7cd9fa4cbfbbcbcdba4c",
-  "size": 20955846,
+  "notes": "New in 0.2.33:\n\n- Call your own devices directly, with no Windows PC in between: pair this Mac with another Mac running Longvox using a six-digit code, then make audio or video calls between them. An incoming call rings and opens a call window on screen. Direct-call pairings made in 0.2.27 need to be made again once.\n- In a direct video call, share one window and, if you allow it, let the other person control that window. You approve each session on this Mac and can stop it at any time. Control needs Screen Recording, Accessibility and Input Monitoring; when Screen Recording or Accessibility is missing, the app now takes you to System Settings.\n- Preview, agents on this Mac from your other devices: switch on \"Let my devices use agents on this Mac\", allow one of your own paired devices, and that device can chat with Codex on this Mac in the folders you approve, even when nobody is at the Mac. Everything is off until you switch it on. Codex must be installed and signed in with your own subscription; Longvox uses no API key. The current Codex cannot limit what it reads, so a second switch, \"Let agents read files outside the approved folders\", must also be on; changes stay limited to the approved folder.\n- Preview, talk to your agents: use the microphone in an agent chat to say what you want and hear the answer. Speech is recognised and spoken on the device you are using. You can be notified when an agent finishes.\n- A new Agents window (Window › Agents) for chatting with agents on your other computers.\n- Longvox for Windows 0.2.2 does not have direct calls or agents yet; joining calls that a Windows PC hosts works as before.",
+  "url": "https://raw.githubusercontent.com/bigsov/longvox-app/main/releases/0.2.33/Longvox-0.2.33.zip",
+  "sha256": "e8613660e796952cc38de2bd90a53e0e79bd38d4109a1f2521b49bd226b2667c",
+  "size": 22742819,
   "page": "https://github.com/bigsov/longvox-app"
 }

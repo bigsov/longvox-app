@@ -22,10 +22,10 @@ encrypted) and join private calls.
 
 ## Download
 
-**[Download Longvox 0.2.27 for Mac](https://github.com/bigsov/longvox-app/raw/main/releases/0.2.27/Longvox-0.2.27.dmg)**
+**[Download Longvox 0.2.33 for Mac](https://github.com/bigsov/longvox-app/raw/main/releases/0.2.33/Longvox-0.2.33.dmg)**
 (Apple silicon, macOS 15 or later)
 
-SHA-256: `ac913c915ea87a964d411cbae1a41d7846b40ec8cec480392b96f858e462be8e`
+SHA-256: `a2b8f39356e8813cd2ef17224f81bd2e487c557c2a1c804516f6ec0dc2a7c53e`
 
 ## Install
 

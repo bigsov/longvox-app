@@ -1,0 +1,8 @@
+New in 0.2.33:
+
+- Call your own devices directly, with no Windows PC in between: pair this Mac with another Mac running Longvox using a six-digit code, then make audio or video calls between them. An incoming call rings and opens a call window on screen. Direct-call pairings made in 0.2.27 need to be made again once.
+- In a direct video call, share one window and, if you allow it, let the other person control that window. You approve each session on this Mac and can stop it at any time. Control needs Screen Recording, Accessibility and Input Monitoring; when Screen Recording or Accessibility is missing, the app now takes you to System Settings.
+- Preview, agents on this Mac from your other devices: switch on "Let my devices use agents on this Mac", allow one of your own paired devices, and that device can chat with Codex on this Mac in the folders you approve, even when nobody is at the Mac. Everything is off until you switch it on. Codex must be installed and signed in with your own subscription; Longvox uses no API key. The current Codex cannot limit what it reads, so a second switch, "Let agents read files outside the approved folders", must also be on; changes stay limited to the approved folder.
+- Preview, talk to your agents: use the microphone in an agent chat to say what you want and hear the answer. Speech is recognised and spoken on the device you are using. You can be notified when an agent finishes.
+- A new Agents window (Window › Agents) for chatting with agents on your other computers.
+- Longvox for Windows 0.2.2 does not have direct calls or agents yet; joining calls that a Windows PC hosts works as before.
