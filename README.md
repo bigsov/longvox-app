@@ -7,6 +7,7 @@
 | Android phones | [Longvox Meet APK](https://github.com/bigsov/longvox-app/releases/latest/download/Longvox-Meet-Android.apk) |
 | Windows 10 and 11, 64-bit | [Longvox Meet portable ZIP](https://github.com/bigsov/longvox-app/releases/latest/download/Longvox-Meet-Windows-x64.zip) |
 | Mac with Apple silicon | [Mac downloads and installation](#install) |
+| iPhone | [Longvox for iPhone (test build)](#longvox-for-iphone-test-build) |
 
 On Android, open the APK and follow the installer. In Longvox, open **Meetings → Check for updates** for later releases. On Windows, extract the whole ZIP and open **Longvox.exe**. Windows saves calls in your Meetings library. For a group call, pair each device in Contacts and choose **Group video call** on Windows.
 
@@ -113,3 +114,17 @@ Calls with a Windows PC may be recorded by that PC, which tells you before you
 join and while recording is active. If you turn on Calendar access, event
 titles and invitees become meeting details that can sync with your paired
 devices.
+
+## Longvox for iPhone (test build)
+
+Longvox 0.1.0, build 23, for iOS 17 or later. Apple allows installation only on iPhones registered with the developer. Installation fails on any other iPhone.
+
+This is a development build, so the iPhone also needs Developer Mode switched on (**Settings → Privacy & Security → Developer Mode**). iOS shows that switch only on an iPhone that has been paired with a Mac for development.
+
+On a registered iPhone, copy this address and open it in Safari.
+
+`itms-services://?action=download-manifest&url=https://raw.githubusercontent.com/bigsov/longvox-app/main/ios/0.1.0-23/manifest.plist`
+
+SHA-256: `03ebe15d62de77f15c580d5cfc8a3322c2e1543af3539f430d4a2375ba990c95`
+
+A version anyone can install will come through TestFlight.

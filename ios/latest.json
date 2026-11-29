@@ -1,0 +1,10 @@
+{
+  "version": "0.1.0",
+  "build": "23",
+  "published": "2026-11-30",
+  "minimumSystemVersion": "17.0",
+  "url": "https://raw.githubusercontent.com/bigsov/longvox-app/main/ios/0.1.0-23/Longvox.ipa",
+  "sha256": "03ebe15d62de77f15c580d5cfc8a3322c2e1543af3539f430d4a2375ba990c95",
+  "size": 19763370,
+  "installUrl": "itms-services://?action=download-manifest&url=https://raw.githubusercontent.com/bigsov/longvox-app/main/ios/0.1.0-23/manifest.plist"
+}
