@@ -119,10 +119,12 @@ devices.
 
 Longvox 0.1.0, build 24, for iOS 17 or later. Apple allows installation only on iPhones registered with the developer. Installation fails on any other iPhone.
 
-On a registered iPhone, copy this address and open it in Safari.
+On a registered iPhone, copy this address, open it in Safari and tap Install.
 
 `itms-services://?action=download-manifest&url=https://raw.githubusercontent.com/bigsov/longvox-app/main/ios/0.1.0-24/manifest.plist`
 
+Before the app opens for the first time, iOS asks for Developer Mode: **Settings → Privacy & Security → Developer Mode**, switch it on, restart the iPhone and confirm. Apple requires this for every app installed outside the App Store and TestFlight.
+
 SHA-256: `90accd4801f44f497a432cabad6204f0915dce34b1b7effe0046998a8606f21e`
 
-A version anyone can install will come through TestFlight.
+A version anyone can install, without Developer Mode, will come through TestFlight.
